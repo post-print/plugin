@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"postprint": {
+			"type": "http",
+			"url": "https://api.postprint.net/mcp/"
+		}
+	}
+}

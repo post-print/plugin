@@ -1,0 +1,16 @@
+{
+  "name": "postprint",
+  "owner": {
+    "name": "PostPrint"
+  },
+  "metadata": {
+    "description": "PostPrint — production MCP"
+  },
+  "plugins": [
+    {
+      "name": "postprint",
+      "source": "./",
+      "description": "PostPrint — research tools — search, cite, and manage academic papers from your editor"
+    }
+  ]
+}
