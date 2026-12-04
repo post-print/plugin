@@ -1,8 +1,8 @@
 {
   "name": "postprint",
   "displayName": "PostPrint",
-  "version": "0.1.10",
-  "description": "PostPrint — research tools — search, cite, and manage academic papers from your editor",
+  "version": "0.5.0",
+  "description": "PostPrint — research tools — follow paper feeds, read papers, and save them to your library from your editor",
   "author": {
     "name": "PostPrint"
   },
@@ -14,5 +14,6 @@
     "citations",
     "mcp"
   ],
-  "logo": "assets/logo.svg"
+  "logo": "assets/logo.svg",
+  "license": "MIT"
 }

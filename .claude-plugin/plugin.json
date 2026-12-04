@@ -1,8 +1,11 @@
 {
   "name": "postprint",
-  "version": "0.1.10",
-  "description": "PostPrint — research tools — search, cite, and manage academic papers from your editor",
+  "version": "0.5.0",
+  "description": "PostPrint — research tools — follow paper feeds, read papers, and save them to your library from your editor",
   "author": {
     "name": "PostPrint"
-  }
+  },
+  "homepage": "https://postprint.net/plugin",
+  "privacyPolicyUrl": "https://postprint.net/privacy",
+  "license": "MIT"
 }

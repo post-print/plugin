@@ -1,0 +1,17 @@
+{
+  "name": "postprint",
+  "version": "0.5.0",
+  "description": "PostPrint — research tools — follow paper feeds, read papers, and save them to your library from your editor",
+  "author": {
+    "name": "PostPrint"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "license": "MIT",
+  "interface": {
+    "displayName": "PostPrint",
+    "developerName": "PostPrint",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}
