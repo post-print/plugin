@@ -1,7 +1,7 @@
 {
   "name": "postprint",
   "version": "0.5.0",
-  "description": "PostPrint — research tools — follow paper feeds, read papers, and save them to your library from your editor",
+  "description": "Follow paper feeds, read papers, and save them to your library from your editor.",
   "author": {
     "name": "PostPrint"
   },

@@ -86,7 +86,7 @@ Tag-driven CI pushes built `dist/` to distribution repos. One-time setup: [DISTR
 
 ```bash
 bun run deploy:qa plugin patch
-bun run deploy:production plugin patch
+bun run deploy:production plugin   # promotes the latest plugin-qa tag, no bump
 ```
 
 ## OAuth
