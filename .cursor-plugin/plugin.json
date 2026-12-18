@@ -1,7 +1,7 @@
 {
   "name": "postprint",
   "displayName": "PostPrint",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "description": "Follow paper feeds, read papers, and save them to your library from your editor.",
   "author": {
     "name": "PostPrint"
