@@ -8,7 +8,7 @@ Source lives under `apps/plugin/`. **Built** output is `dist/dev`, `dist/qa`, an
 
 ### Codex
 
-Codex discovers the plugin through `apps/plugin/.codex-plugin/plugin.json`. The manifest exposes the bundled `postprint` skill, the HTTP MCP configuration, and the Codex hook file. For repo-local use, the root [`../.codex/config.toml`](../../.codex/config.toml) remains the source of truth for the three PostPrint environments and Playwright MCP server.
+Codex discovers the plugin through `apps/plugin/.codex-plugin/plugin.json`. The manifest exposes the bundled `postprint` and `look-it-up` skills, the HTTP MCP configuration, and the Codex hook file. For repo-local use, the root [`../.codex/config.toml`](../../.codex/config.toml) remains the source of truth for the three PostPrint environments and Playwright MCP server.
 
 To test the packaged plugin, build a mode and install the resulting directory through the Codex plugin directory or a repo-scoped marketplace entry:
 
@@ -36,7 +36,7 @@ Install commands and org placeholders: [DISTRIBUTION.md](./DISTRIBUTION.md) § C
 
 ### ChatGPT plugin directory
 
-The production build also writes **`dist/chatgpt/`** and **`dist/chatgpt.zip`**: an Agent Plugins bundle with a root `plugin.json` (`$schema` and `extensions["com.openai"].interface` listing fields), `mcp.json` (streamable HTTP), the `postprint` skill, and the app icon as `assets/logo.png`. Upload the ZIP in the OpenAI platform dashboard. The production workflow saves it as the `postprint-chatgpt-plugin-<version>` artifact.
+The production build also writes **`dist/chatgpt/`** and **`dist/chatgpt.zip`**: an Agent Plugins bundle with a root `plugin.json` (`$schema` and `extensions["com.openai"].interface` listing fields), `mcp.json` (streamable HTTP), the `postprint` and `look-it-up` skills, and the app icon as `assets/logo.png`. Upload the ZIP in the OpenAI platform dashboard. The production workflow saves it as the `postprint-chatgpt-plugin-<version>` artifact.
 
 This bundle never goes to the `plugin` repository. A root `plugin.json` with `com.openai` makes Codex ignore `.codex-plugin`. The listing text and limits live in [`scripts/chatgptPlugin.ts`](./scripts/chatgptPlugin.ts); the build fails when a field is over its limit. Review cases, the demo video, and reviewer credentials go in the dashboard.
 
@@ -115,6 +115,7 @@ dist/*/.claude-plugin/marketplace.json   # generated at build (catalog id = post
 .cursor-plugin/plugin.json
 .claude-plugin/plugin.json
 skills/postprint/SKILL.md
+skills/look-it-up/SKILL.md         # any research question goes through PostPrint first
 rules/postprint.mdc
 agents/research-assistant.md
 hooks/hooks.json
